@@ -1,9 +1,11 @@
 import { View, Text, StyleSheet, TextInput } from "react-native";
 import ButtonPrimary from "../components/ButtonPrimary";
 import { useState } from "react";
+import { useNavigate } from "react-router-native";
 
-export default function LoginScreen({ navigation }: any) {
+export default function LoginScreen() {
   const [user, setUser] = useState("");
+  const navigate = useNavigate();
 
   return (
     <View style={styles.container}>
@@ -18,7 +20,7 @@ export default function LoginScreen({ navigation }: any) {
 
       <ButtonPrimary
         label="Ingresar"
-        onPress={() => navigation.navigate("Home")}
+        onPress={() => navigate('/home')}
       />
     </View>
   );

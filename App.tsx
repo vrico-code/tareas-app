@@ -1,15 +1,12 @@
-import { NavigationContainer } from '@react-navigation/native';
-import AppNavigator from './src/navigation/AppNavigator';
 import { StatusBar } from 'expo-status-bar';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import ReactRouterNavigator from './src/navigation/ReactRouterNavigator';
 
 export default function App() {
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <NavigationContainer>
-        <AppNavigator />
-        <StatusBar style="auto" />
-      </NavigationContainer>
+      <ReactRouterNavigator />
+      <StatusBar style="auto" />
     </GestureHandlerRootView>
   );
 }
